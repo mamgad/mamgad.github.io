@@ -3,48 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian &middot; Mohamed Amgad Khater</title>
+<title>Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian · Mohamed Amgad Khater</title>
 <meta name="description" content="How I turned my scattered brain into a productivity powerhouse using AI automation and clever tooling">
 <meta name="author" content="Mohamed Amgad Khater">
 <meta name="theme-color" content="#f2f0e5">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://amgad.io/posts/advanced-obsidian-project-management-system/">
 <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('quiet'))d.classList.add('quiet');if(localStorage.getItem('theme')==='dark')d.setAttribute('data-theme','dark')}catch(e){}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('mo');window.__moT=setTimeout(function(){d.classList.remove('mo')},4000)}})(document.documentElement)</script>
 <link rel="preload" href="/fonts/jbm-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/jbm-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/main.min.6aecf1ea385bb4a60f0c088248327547c6b7be54e3164df1f350fa03df680ef0.css" integrity="sha256-auzx6jhbtKYPDAiCSDJ1R8a3vlTjFk3x81D6A99oDvA=">
+<link rel="stylesheet" href="/css/main.min.7bab953cd2b215beea1d7ccb2af3d92c997c8067b3198f3c1fe661af9acddb11.css" integrity="sha256-e6uVPNKyFb7qHXzLKvPZLJl8gGezGY88H&#43;Zhr5rN2xE=">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link href="https://github.com/mamgad" rel="me">
-<link href="https://eg.linkedin.com/in/moh-amgad" rel="me">
+<link href="https://www.linkedin.com/in/moh-amgad" rel="me">
 <link href="https://twitter.com/moh_amgad" rel="me">
+
+<meta property="og:site_name" content="Mohamed Amgad Khater">
+<meta property="og:title" content="Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian · Mohamed Amgad Khater">
+<meta property="og:description" content="How I turned my scattered brain into a productivity powerhouse using AI automation and clever tooling">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://amgad.io/posts/advanced-obsidian-project-management-system/">
-  <meta property="og:site_name" content="Mohamed Amgad Khater">
-  <meta property="og:title" content="Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian">
-  <meta property="og:description" content="How I turned my scattered brain into a productivity powerhouse using AI automation and clever tooling">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="posts">
-    <meta property="article:published_time" content="2025-08-10T15:30:00+03:00">
-    <meta property="article:modified_time" content="2026-12-06T15:11:00+02:00">
-    <meta property="article:tag" content="Productivity">
-    <meta property="article:tag" content="Adhd">
-    <meta property="article:tag" content="Ai-Assistant">
-    <meta property="article:tag" content="Obsidian">
-    <meta property="article:tag" content="Claude-Code">
-    <meta property="article:tag" content="Automation">
-    <meta property="og:image" content="https://amgad.io/img/og-card.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://amgad.io/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Amgad Khater: Security R&amp;D Tech Lead">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://amgad.io/img/og-card.png">
+<meta name="twitter:title" content="Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian · Mohamed Amgad Khater">
+<meta name="twitter:description" content="How I turned my scattered brain into a productivity powerhouse using AI automation and clever tooling">
+<meta name="twitter:creator" content="@moh_amgad">
+<meta property="article:published_time" content="2025-08-10T15:30:00+03:00">
+<meta property="article:modified_time" content="2025-08-12T01:44:34+03:00">
+<meta property="article:author" content="https://amgad.io/">
+<meta property="article:tag" content="productivity">
+<meta property="article:tag" content="adhd">
+<meta property="article:tag" content="ai-assistant">
+<meta property="article:tag" content="obsidian">
+<meta property="article:tag" content="claude-code">
+<meta property="article:tag" content="automation">
 
-
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://amgad.io/img/og-card.png">
-  <meta name="twitter:title" content="Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian">
-  <meta name="twitter:description" content="How I turned my scattered brain into a productivity powerhouse using AI automation and clever tooling">
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","articleSection":"Blog Posts","author":{"@id":"https://amgad.io/#person","@type":"Person","name":"Mohamed Amgad Khater","url":"https://amgad.io/"},"dateCreated":"2025-08-10T15:30:00+03:00","dateModified":"2026-12-06T15:11:00+02:00","datePublished":"2025-08-10T15:30:00+03:00","description":"How I turned my scattered brain into a productivity powerhouse using AI automation and clever tooling","headline":"Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian","inLanguage":"en","keywords":["productivity","adhd","ai-assistant","obsidian","claude-code","automation"],"mainEntityOfPage":"https://amgad.io/posts/advanced-obsidian-project-management-system/","name":"Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian","publisher":{"@id":"https://amgad.io/#person","@type":"Person","name":"Mohamed Amgad Khater","url":"https://amgad.io/"},"url":"https://amgad.io/posts/advanced-obsidian-project-management-system/","wordCount":1769}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://amgad.io/posts/advanced-obsidian-project-management-system/#article","@type":"BlogPosting","author":{"@id":"https://amgad.io/#person","@type":"Person","name":"Mohamed Amgad Khater","url":"https://amgad.io/"},"dateModified":"2025-08-12T01:44:34+03:00","datePublished":"2025-08-10T15:30:00+03:00","description":"How I turned my scattered brain into a productivity powerhouse using AI automation and clever tooling","headline":"Vibe Coding My Way Out of ADHD: How I Built an AI Assistant with Claude Code and Obsidian","image":"https://amgad.io/img/og-card.png","inLanguage":"en","isPartOf":{"@id":"https://amgad.io/#website"},"keywords":"productivity, adhd, ai-assistant, obsidian, claude-code, automation","mainEntityOfPage":"https://amgad.io/posts/advanced-obsidian-project-management-system/","publisher":{"@id":"https://amgad.io/#person","@type":"Person","name":"Mohamed Amgad Khater","url":"https://amgad.io/"},"url":"https://amgad.io/posts/advanced-obsidian-project-management-system/","wordCount":1769}</script>
 
 
 
@@ -77,7 +80,7 @@
   <p class="ph-lead">How I turned my scattered brain into a productivity powerhouse using AI automation and clever tooling</p>
   <p class="meta">
     <time datetime="2025-08-10">10 August 2025</time>
-    <span>9 min read</span><span>Updated 6 Dec 2026</span>
+    <span>9 min read</span><span>Updated 12 Aug 2025</span>
   </p>
 </header>
 
@@ -156,7 +159,7 @@
 └── scripts/         # Automation magic
 </code></pre><p>The key insight: <strong>Structure without rigidity</strong>. I can dump thoughts anywhere, and the system helps me organize later.</p>
 <p><strong>The magic part?</strong> When I ask Claude to create tasks and projects, Obsidian&rsquo;s graph view automatically shows all the connections between my notes, tasks, and projects. No manual linking required - just ask Claude to organize something, and boom, the visual web of my work appears.</p>
-<p><img src="/img/Screenshot%202025-08-12%20003843.png" alt="Obsidian Graph View showing interconnected projects and tasks"></p>
+<p><img src="/img/Screenshot%202025-08-12%20003843.png" alt="Obsidian Graph View showing interconnected projects and tasks" width="684" height="780" loading="lazy" decoding="async"></p>
 <blockquote>
 <p><strong>Note:</strong> Actual project and task names are hidden for privacy. All examples in this post use dummy data.</p></blockquote>
 <h3 id="step-2-claude-code-as-my-ai-sidekick">Step 2: Claude Code as My AI Sidekick<a class="anchor" href="#step-2-claude-code-as-my-ai-sidekick" aria-label="Link to this section">#</a></h3>
@@ -440,6 +443,6 @@ using the hybrid format and generate the next available task ID.
   </div>
 </footer>
 
-<script src="/js/site.59302c45707b6f0c53cdabd3ad3423fb833f25095742356b50c126da2ac032a0.js" integrity="sha256-WTAsRXB7bwxTzavTrTQj&#43;4M/JQlXQjVrUMEm2irAMqA=" defer></script>
+<script src="/js/site.3888e78e6d17184966c815b48df8fb722dd70b580a9fde245ffb40b687f73e96.js" integrity="sha256-OIjnjm0XGElmyBW0jfj7ci3XC1gKn94kX/tAtof3PpY=" defer></script>
 </body>
 </html>
