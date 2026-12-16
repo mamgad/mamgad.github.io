@@ -8,6 +8,7 @@ Also known as Mohamed Amgad and Mohamed Khater.
 
 - [About](https://amgad.io/about/): Mohamed Amgad Khater is a security R&D tech lead building an AI-native ASPM platform, blue- and red-team agents and the security architecture of an AI-powered WAF.
 - [Resume](https://amgad.io/resume/): Resume of Mohamed Amgad Khater, Security R&D Tech Lead: experience at Cyshield, Unifonic and Shieldfy, OSAI and OSWE certifications, CVEs and CTF results.
+- [Security research and CVEs](https://amgad.io/research/): Every CVE published by Mohamed Amgad Khater, grouped by kind, with CVSS scores and a link to each Wordfence or Patchstack advisory, plus bug bounty disclosures.
 - [Professional Certifications](https://amgad.io/certificates/): Security certifications held by Mohamed Amgad Khater, including OSAI, OSWE, eWPTXv2, eCPPTv2, eMAPT, CDP, CCSE and CCNSE, each with a verification link.
 - [Home](https://amgad.io/): Security R&D Tech Lead building AI-native security products, agentic systems, and the model infrastructure and evaluation work underneath them
 
@@ -46,7 +47,7 @@ Also known as Mohamed Amgad and Mohamed Khater.
 
 ## Optional
 
-Vulnerability research: every published CVE, newest first. In 2026 alone, more than 75 in WordPress plugins, disclosed through Wordfence and Patchstack.
+Vulnerability research: every published CVE, newest first. In 2026 alone, more than 75 in WordPress plugins, disclosed through Wordfence and Patchstack. Grouped by kind, with scores: https://amgad.io/research/
 
 - [CVE-2026-136605](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/wp-extra/wp-extra-871-unauthenticated-stored-cross-site-scripting-via-comment-field): Unauthenticated Stored XSS in WP EXtra plugin for WordPress (≤ 8.7.1)
 - [CVE-2026-132205](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/yith-woocommerce-subscription/yith-woocommerce-subscription-4240-unauthenticated-stored-cross-site-scripting-via-billing-address-firstlast-name-via-store-api-checkout): Unauthenticated Stored XSS in YITH WooCommerce Subscription plugin for WordPress (≤ 4.24.0)

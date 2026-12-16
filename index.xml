@@ -10,6 +10,13 @@
     <webMaster>moh_amgad@hotmail.com (Mohamed Amgad Khater)</webMaster>
     <atom:link href="https://amgad.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Security research and CVEs</title>
+      <link>https://amgad.io/research/</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><author>moh_amgad@hotmail.com (Mohamed Amgad Khater)</author>
+      <guid>https://amgad.io/research/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Resume</title>
       <link>https://amgad.io/resume/</link>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0200</pubDate><author>moh_amgad@hotmail.com (Mohamed Amgad Khater)</author>
